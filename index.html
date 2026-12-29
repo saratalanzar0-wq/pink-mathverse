@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MathVerse | A World of Mathematics</title>
+
+<style>
+:root {
+  --pink: #ff4f9a;
+  --light: #fff0f7;
+  --deep: #d92b78;
+  --white: #ffffff;
+  --text: #54233c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff8fc;
+  color: var(--text);
+}
+
+header {
+  background: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 3px 15px #f7c6dc;
+}
+
+.logo {
+  color: var(--deep);
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  margin-left: 18px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--pink);
+}
+
+.hero {
+  min-height: 570px;
+  padding: 65px 8%;
+  background: linear-gradient(135deg,#ffe0ef,#fff5fa,#ffc5df);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 35px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  color: var(--deep);
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.profile {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid white;
+  box-shadow: 0 8px 30px #e78bb7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: var(--pink);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--deep);
+  transform: translateY(-4px);
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section-title {
+  color: var(--deep);
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #98647d;
+  margin-bottom: 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 22px;
+  box-shadow: 0 5px 20px #f5c9dc;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card .emoji {
+  font-size: 42px;
+}
+
+.card h3 {
+  color: var(--deep);
+  margin: 15px 0;
+}
+
+.card p {
+  line-height: 1.6;
+  color: #79536a;
+}
+
+.challenge {
+  background: linear-gradient(135deg,#ffdaeb,#fff0f7);
+  border-radius: 25px;
+  padding: 35px 20px;
+  max-width: 650px;
+  margin: auto;
+}
+
+#question {
+  font-size: 23px;
+  margin: 22px 0;
+}
+
+#answer {
+  padding: 13px;
+  border: 2px solid #f4a5c8;
+  border-radius: 12px;
+  width: 190px;
+  font-size: 16px;
+}
+
+#result {
+  margin-top: 18px;
+  font-weight: bold;
+  color: var(--deep);
+}
+
+footer {
+  text-align: center;
+  background: #ffe0ef;
+  padding: 30px;
+  color: var(--deep);
+  line-height: 2;
+}
+
+@media(max-width:650px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 5px;
+    display: inline-block;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🎀 MathVerse</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#learn">Learn</a>
+    <a href="#games">Games</a>
+    <a href="#challenge">Challenge</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div>
+    <p>WELCOME TO MY MATHEMATICAL WORLD</p>
+    <h1>Explore the<br>Beauty of Math ♡</h1>
+    <p>
+      A little place where numbers become magic,
+      ideas become discoveries, and learning becomes fun.
+    </p>
+    <a class="btn" href="#learn">Explore Math</a>
+  </div>
+
+  <img
+    class="profile"
+    src="1797624432156.jpg"
+    alt="My Profile Picture"
+  >
+</section>
+
+<section id="learn">
+  <h2 class="section-title">Explore Mathematics</h2>
+  <p class="subtitle">Discover, understand and enjoy every equation.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">📐</div>
+      <h3>Analysis</h3>
+      <p>Sequences, functions, limits and calculus.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🔢</div>
+      <h3>Algebra</h3>
+      <p>Matrices, vectors, equations and structures.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">📏</div>
+      <h3>Geometry</h3>
+      <p>Shapes, dimensions and mathematical beauty.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎓</div>
+      <h3>University Math</h3>
+      <p>Explore mathematical concepts at university level.</p>
+    </div>
+  </div>
+</section>
+
+<section id="games">
+  <h2 class="section-title">Brain Games 🧠</h2>
+  <p class="subtitle">Train your mind and have fun!</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">🧩</div>
+      <h3>Math Puzzles</h3>
+      <p>Challenge your logical thinking.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">⚡</div>
+      <h3>Quick Quiz</h3>
+      <p>Test your mathematical knowledge.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💡</div>
+      <h3>Math Facts</h3>
+      <p>Discover surprising facts about numbers.</p>
+    </div>
+  </div>
+</section>
+
+<section id="challenge">
+  <h2 class="section-title">Daily Math Challenge 💗</h2>
+  <p class="subtitle">Can you solve today's question?</p>
+
+  <div class="challenge">
+    <h3>Let's test your brain!</h3>
+    <p id="question">What is 12 × 8 + 4?</p>
+
+    <input id="answer" type="number" placeholder="Your answer">
+
+    <br>
+
+    <button class="btn" onclick="checkAnswer()">
+      Check Answer
+    </button>
+
+    <p id="result"></p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">A Beautiful Mathematical Fact ✨</h2>
+  <div class="challenge">
+    <p>
+      Mathematics is not just about numbers.
+      It is the language we use to understand the universe.
+    </p>
+    <h2 style="color:#d92b78;margin-top:20px">
+      ∞ + ♡ = Math
+    </h2>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h2>MathVerse 🎀</h2>
+  <p>Learning math, one beautiful idea at a time.</p>
+  <p>Made with ♡ and a passion for mathematics.</p>
+  <p>© 2027 MathVerse</p>
+</footer>
+
+<script>
+function checkAnswer() {
+  const answer = document.getElementById("answer").value;
+  const result = document.getElementById("result");
+
+  if (answer === "") {
+    result.textContent = "Enter your answer first!";
+  } else if (Number(answer) === 100) {
+    result.textContent = "Correct! You're amazing! 🎀";
+  } else {
+    result.textContent = "Not quite! Try again. 💗";
+  }
+}
+</script>
+
+</body>
+</html>
